@@ -1,9 +1,9 @@
 {
-  "latest_version_num": 7,
-  "latest_version_name": "2.5.0",
+  "latest_version_num": 8,
+  "latest_version_name": "2.6.0",
   "update_required": true,
   "force_update": true,
-  "minimum_supported_version": 7,
+  "minimum_supported_version": 8,
   "message": "A new version of the app is available. Kindly update the app to be able to use all the new features.",
   "force_update_message": "A new version of the app is available. Please update to continue."
 }
